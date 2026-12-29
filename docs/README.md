@@ -40,7 +40,7 @@ I'm still designing the theme for the new interface and struggling with some lay
 It is used to dual-boot chromeOS, or even multi-boot, which is installed on no chromebook by using [Brunch Framework](https://github.com/sebanc/brunch).
 #### Feature
 - Set default `.img` and `.img.grub.txt` files through graphical interface;
-- Automatically detect matching `NAME.img` and `NAME.img.grub.txt` pairs in the root of a selected partition;
+- Automatically detect matching `NAME.img` and `NAME.img.grub.txt` pairs in the root of each detected partition;
 - Using patched [grub](https://github.com/a1ive/grub) of [a1ive](https://github.com/a1ive), it totally supports secure boot，
   - It can load any unsigned kernel;
 - Mouse and PS/2 trackpad;
@@ -87,15 +87,15 @@ Right click | [ESC]
 ## 🧭Guide⬇️
 
 ### Copy in ESP
-- Copy the folder `zip: EFI/brunch` into `ESP: \\EFI`;
+- Copy the folder `zip: EFI/brunch` into `ESP: \EFI`;
 ### Set default file (refer to gif animation)
 - According to the prompt, select the item - [File]; (refer to gif animation)
 - Enter the file manager of Grub2, and search for the `.img` and `.img.grub.txt` files, and set them as default; (refer to gif animation)
 
 ### Automatically detect an image
-- Open the Brunch file manager and select a partition; matching pairs appear as `ChromeOS: NAME [device]` entries.
+- Open the Brunch file manager; matching pairs from the root of each detected partition appear as `ChromeOS: NAME [device]` entries alongside the device entries.
 - Select an entry to save that image/config pair, then return to the main menu and choose ChromeOS to boot it.
-- Automatic detection scans only the partition root; it does not search nested folders.
+- Automatic detection checks only partition roots; it does not search nested folders.
 
 ## 📝FAQ❓️
 
